@@ -1,3 +1,8 @@
+# 리팩터링 2판
+- 코드 구조를 체계적으로 개선하여 효율적인 리팩터링 구현하기
+- 마틴 파울러 저/개앞맵시, 남기혁 역 | 한빛미디어 | 2020년 04월 01일 | 
+- 원서 : Refactoring: Improving the Design of Existing Code (2nd Edition)
+
 ## 목차
 
 ### CHAPTER 01 리팩터링: 첫 번째 예시
